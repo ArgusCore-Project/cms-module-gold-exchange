@@ -1,0 +1,10 @@
+{
+    "slug": "gold-exchange",
+    "name": "Gold exchange",
+    "description": "Players turn a character's gold into points for the shop in the game (or for the website's shop), at a rate the owner sets.",
+    "version": "1.0.0",
+    "author": "ArgusCMS",
+    "namespace": "Modules\\GoldExchange",
+    "provider": "Provider",
+    "requires": []
+}
